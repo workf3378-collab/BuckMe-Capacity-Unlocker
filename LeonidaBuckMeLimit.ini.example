@@ -1,0 +1,14 @@
+; BuckMe Capacity Unlocker
+; Recommended configuration
+
+buckme = auto
+buckme_limit = 1000000
+pocket = off
+pocket_limit = 20000
+put_back = off
+backup = on
+backup_keep = 5
+notices = on
+
+; Optional: specify your own save directory.
+; saves_folder = C:\Your\Save\Directory

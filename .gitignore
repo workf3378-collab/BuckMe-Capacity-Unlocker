@@ -1,0 +1,39 @@
+# Compiled files
+build/
+*.asi
+*.dll
+*.exe
+*.o
+*.pdb
+
+# Personal configurations
+*.ini
+.env
+.env.*
+*.local
+
+# Game saves and backups
+saves/
+backups/
+*SARC*
+*.sav
+*.bak
+
+# Logs and crash reports
+*.log
+*.dmp
+
+# Credentials and private keys
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*
+secrets*
+
+# Temporary files
+*.tmp
+*.zip
+*.7z
+.DS_Store
+Thumbs.db
